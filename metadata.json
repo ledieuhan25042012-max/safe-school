@@ -1,0 +1,7 @@
+{
+  "name": "SAFE SCHOOL - Bảo Vệ Học Đường",
+  "description": "Hệ thống an toàn học đường toàn diện: Báo cáo khẩn cấp, ẩn danh, diễn đàn và trợ lý AI.",
+  "requestFramePermissions": [
+    "microphone"
+  ]
+}
